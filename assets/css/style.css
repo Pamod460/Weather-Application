@@ -1,0 +1,88 @@
+body {
+    background-color: rgba(107, 106, 106, 0.2);
+}
+
+.input-group :nth-child(2) {
+    border-left: none;
+    border-right: none;
+
+}
+
+.card {
+    backdrop-filter: blur(15px);
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.input-group {
+    border-radius: 25px;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.25);
+}
+.input-group-text {
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+.form-control {
+    background-color: transparent;
+    border: none;
+    color: white;
+    box-shadow: none;
+}
+.form-control:focus {
+    box-shadow: none;
+    border-color: none;
+    background-color: transparent;
+}
+.separator{
+    height: 5px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin: 20px 0;
+}
+
+::placeholder {
+    color: #ffffff !important;
+    opacity: 1; /* Important for Firefox */
+}
+
+input.form-control::placeholder {
+    color: #ffffff !important;
+}
+.search-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.search-wrapper input {
+    padding-right: 30px; /* Space for the clear button */
+}
+
+.clear-btn {
+    position: absolute;
+    right: 0;
+    margin-right: -20%;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.clear-btn:hover {
+    color: #f1f1f1;
+}
+.forecast-box,
+.highlight-card {
+    background: #c9c9c9;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
